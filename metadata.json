@@ -1,0 +1,5 @@
+{
+  "name": "BovinoAI - Controle de Inseminação",
+  "description": "Aplicativo para controle de inseminação artificial em bovinos, permitindo o registro de eventos, acompanhamento de gestação e gestão do rebanho.",
+  "requestFramePermissions": []
+}
